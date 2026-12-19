@@ -12,8 +12,6 @@ permalink: /courses/abhidhamma/lesson-1-pt
   TODO: replace the hero image with a real file.
 -->
 
-# Conceitos e Realidades Últimas: Abhidhamma, Lição 1
-
 written on December 9th, 2026 by Brazil Ariyañāṇa Bhikkhu • 🕒 5 min read
 
 ![Conceitos e Realidades Últimas: Abhidhamma, Lição 1](http://www.brazilianmonk.org/assets/img/abhidhamma-lesson-1.png)

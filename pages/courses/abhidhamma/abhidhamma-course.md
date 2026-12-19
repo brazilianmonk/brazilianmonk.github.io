@@ -17,7 +17,8 @@ An introductory course on the Theravāda Abhidhamma — the part of the Buddha's
 **Course structure**
 
 1. [Concepts and Ultimate Realities — Lesson 1](/courses/abhidhamma/lesson-1-en) — available
-2. Further lessons — coming soon
+2. [Analysis of Concepts — Lesson 2](/courses/abhidhamma/lesson-2-en) — available
+3. Further lessons — coming soon
 
 ---
 
@@ -34,7 +35,8 @@ Un curso introductorio sobre el Theravāda Abhidhamma — la parte de la enseña
 **Estructura del curso**
 
 1. [Conceptos y Realidades Últimas — Lección 1](/courses/abhidhamma/lesson-1-es) — disponible
-2. Próximas lecciones — próximamente
+2. [Análisis de los Conceptos — Lección 2](/courses/abhidhamma/lesson-2-es) — disponible
+3. Próximas lecciones — próximamente
 
 ---
 
@@ -51,4 +53,5 @@ Um curso introdutorio sobre o Theravāda Abhidhamma — a parte do ensinamento d
 **Estrutura do curso**
 
 1. [Conceitos e Realidades Últimas — Lição 1](/courses/abhidhamma/lesson-1-pt) — disponível
-2. Próximas lições — em breve
+2. [Análise dos Conceitos — Lição 2](/courses/abhidhamma/lesson-2-pt) — disponível
+3. Próximas lições — em breve

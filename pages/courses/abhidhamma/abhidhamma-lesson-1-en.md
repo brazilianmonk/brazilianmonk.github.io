@@ -12,8 +12,6 @@ permalink: /courses/abhidhamma/lesson-1-en
   TODO: replace the hero image with a real file.
 -->
 
-# Concepts and Ultimate Realities: Abhidhamma, Lesson 1
-
 written on December 9th, 2026 by Brazil Ariyañāṇa Bhikkhu • 🕒 5 min read
 
 ![Concepts and Ultimate Realities: Abhidhamma, Lesson 1](http://www.brazilianmonk.org/assets/img/abhidhamma-lesson-1.png)
